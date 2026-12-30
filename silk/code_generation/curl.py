@@ -26,7 +26,7 @@ def _curl_process_params(body, content_type, query_params):
         if isinstance(body, (dict, list)):
             body = json.dumps(body)
         modifier = '-d'
-    # See http://curl.haxx.se/docs/manpage.html#-F
+    # See https://curl.haxx.se/docs/manpage.html#-F
     # for multipart vs x-www-form-urlencoded
     # x-www-form-urlencoded is same way as browser,
     # multipart is RFC 2388 which allows file uploads.
